@@ -1,0 +1,17 @@
+{
+  "name": "Yojana Alert India",
+  "short_name": "YojanaAlert",
+  "description": "Government Schemes & Sarkari Job Updates Portal",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F4F7FF",
+  "theme_color": "#0B3D91",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f514.png",
+      "sizes": "72x72",
+      "type": "image/png"
+    }
+  ]
+}

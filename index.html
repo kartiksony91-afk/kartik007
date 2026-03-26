@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Yojana Alert India – Government Schemes & Sarkari Job Updates</title>
+<meta name="description" content="Latest Government Schemes, Sarkari Jobs, Admit Card, Results and Official Updates in One Place."/>
+<meta property="og:title" content="Yojana Alert India"/>
+<meta property="og:description" content="Latest Government Schemes, Sarkari Jobs, Admit Card, Results and Official Updates in One Place."/>
+<meta property="og:type" content="website"/>
+<meta name="theme-color" content="#0B3D91"/>
+<link rel="manifest" href="manifest.json"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&family=Hind:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --navy:#0B3D91;
+  --navy2:#0a2d6b;
+  --orange:#FF9933;
+  --orange2:#e6851a;
+  --white:#FFFFFF;
+  --light:#F4F7FF;
+  --card:#FFFFFF;
+  --text:#1a1a2e;
+  --muted:#6b7280;
+  --border:#dde3f0;
+  --green:#138808;
+  --red:#dc2626;
+  --gold:#FFD700;
+  --shadow:0 2px 20px rgba(11,61,145,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Hind',sans-serif;background:var(--light);color:var(--text);min-height:100vh;overflow-x:hidden}
+::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:#e8edf8}::-webkit-scrollbar-thumb{background:var(--orange);border-radius:4px}
+
+/* ── TRICOLOR STRIPE ── */
+.stripe{height:5px;background:linear-gradient(to right,var(--orange) 33.3%,#fff 33.3% 66.6%,var(--green) 66.6%)}
+
+/* ── HEADER ── */
+.header{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);position:sticky;top:5px;z-index:200;box-shadow:0 4px 24px rgba(11,61,145,.4)}
+.header-inner{max-width:1000px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:10px 16px;gap:10px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:12px;cursor:pointer;text-decoration:none}
+.logo-icon{width:48px;height:48px;background:linear-gradient(135deg,var(--orange),#ffb347);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:24px;flex-shrink:0;box-shadow:0 3px 12px rgba(255,153,51,.5);animation:pulse-logo 3s ease-in-out infinite}
+@keyframes pulse-logo{0%,100%{box-shadow:0 3px 12px rgba(255,153,51,.5)}50%{box-shadow:0 3px 20px rgba(255,153,51,.8)}}
+.logo-text .name{font-family:'Baloo 2',cursive;font-size:20px;font-weight:800;color:#fff;line-height:1;letter-spacing:.3px}
+.logo-text .name span{color:var(--orange)}
+.logo-text .sub{font-size:10px;color:#93a8d8;letter-spacing:.5px;margin-top:1px}
+.header-right{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.hbtn{border:none;border-radius:9px;padding:8px 16px;font-weight:700;cursor:pointer;font-size:12px;font-family:'Hind',sans-serif;transition:all .2s;letter-spacing:.2px}
+.hbtn-admin{background:var(--orange);color:#fff}
+.hbtn-admin:hover{background:var(--orange2);transform:translateY(-1px)}
+.hbtn-add{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.25)}
+.hbtn-add:hover{background:rgba(255,255,255,.2)}
+.hbtn-logout{background:rgba(255,255,255,.08);color:#ccd5f0;border:1px solid rgba(255,255,255,.15)}
+.hbtn-logout:hover{background:#ef4444;color:#fff;border-color:#ef4444}
+.admin-badge{background:rgba(255,215,0,.15);border:1px solid rgba(255,215,0,.35);color:var(--gold);font-size:11px;padding:4px 12px;border-radius:7px;font-weight:700;letter-spacing:.3px}
+.hbtn-share{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.2);font-size:14px;padding:8px 12px}
+
+/* ── TICKER ── */
+.ticker-bar{background:var(--orange);overflow:hidden;display:flex}
+.ticker-label{background:var(--navy);color:#fff;font-size:11px;font-weight:700;padding:7px 14px;white-space:nowrap;letter-spacing:.5px;flex-shrink:0;display:flex;align-items:center}
+.ticker-track{overflow:hidden;flex:1;padding:7px 0}
+.ticker-scroll{display:inline-flex;gap:48px;white-space:nowrap;animation:ticker-anim 40s linear infinite}
+.ticker-scroll:hover{animation-play-state:paused}
+@keyframes ticker-anim{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.ticker-item{font-size:12px;color:#fff;font-weight:600;cursor:pointer;transition:opacity .2s}
+.ticker-item:hover{opacity:.8}
+.ticker-item::before{content:"🔔 ";font-size:10px}
+
+/* ── NAV ── */
+.nav{background:#fff;border-bottom:2px solid var(--border);position:sticky;top:73px;z-index:190;box-shadow:0 2px 10px rgba(11,61,145,.07)}
+.nav-inner{max-width:1000px;margin:0 auto;display:flex;overflow-x:auto;padding:0 10px;gap:0}
+.nav-item{padding:12px 16px;font-size:13px;font-weight:600;color:var(--muted);border:none;background:none;cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap;transition:all .2s;margin-bottom:-2px;font-family:'Hind',sans-serif}
+.nav-item.active,.nav-item:hover{color:var(--navy);border-bottom-color:var(--orange)}
+
+/* ── HERO BANNER (home only) ── */
+.hero{background:linear-gradient(135deg,var(--navy) 0%,#1565c0 60%,var(--navy2) 100%);padding:32px 16px;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
+.hero-inner{max-width:700px;margin:0 auto;position:relative}
+.hero h1{font-family:'Baloo 2',cursive;font-size:clamp(22px,5vw,36px);font-weight:800;color:#fff;line-height:1.2;margin-bottom:10px}
+.hero h1 span{color:var(--orange)}
+.hero p{font-size:14px;color:#c5d5f0;line-height:1.7;margin-bottom:20px}
+.hero-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.hero-btn{padding:11px 24px;border-radius:10px;font-weight:700;font-size:13px;cursor:pointer;border:none;font-family:'Hind',sans-serif;transition:all .2s}
+.hero-btn-primary{background:var(--orange);color:#fff;box-shadow:0 4px 16px rgba(255,153,51,.4)}
+.hero-btn-primary:hover{background:var(--orange2);transform:translateY(-2px)}
+.hero-btn-secondary{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.3)}
+.hero-btn-secondary:hover{background:rgba(255,255,255,.2)}
+.hero-stats{display:flex;gap:24px;justify-content:center;margin-top:24px;flex-wrap:wrap}
+.hstat{text-align:center}
+.hstat-val{font-family:'Baloo 2',cursive;font-size:26px;font-weight:800;color:var(--orange)}
+.hstat-lbl{font-size:11px;color:#93a8d8;letter-spacing:.5px}
+
+/* ── MAIN LAYOUT ── */
+.main{max-width:1000px;margin:0 auto;padding:16px;display:grid;grid-template-columns:1fr 280px;gap:16px}
+@media(max-width:700px){.main{grid-template-columns:1fr}.sidebar{display:none}}
+
+/* ── SEARCH ── */
+.search-wrap{position:relative;margin-bottom:14px}
+.search-ico{position:absolute;left:14px;top:50%;transform:translateY(-50%);font-size:16px;pointer-events:none}
+.search-inp{width:100%;padding:13px 14px 13px 44px;background:#fff;border:2px solid var(--border);border-radius:12px;font-size:14px;font-family:'Hind',sans-serif;outline:none;transition:border-color .2s;color:var(--text)}
+.search-inp:focus{border-color:var(--orange);box-shadow:0 0 0 3px rgba(255,153,51,.12)}
+
+/* ── SECTION HEADER ── */
+.sec-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.sec-title{font-family:'Baloo 2',cursive;font-size:17px;font-weight:700;color:var(--navy);border-left:4px solid var(--orange);padding-left:10px}
+.sec-count{font-size:12px;color:var(--muted);background:#e8edf8;padding:3px 10px;border-radius:20px;font-weight:600}
+
+/* ── CATEGORY CHIPS ── */
+.cat-row{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:14px}
+.cat-chip{padding:6px 14px;border-radius:20px;border:1.5px solid var(--border);background:#fff;font-size:12px;font-weight:600;color:var(--muted);cursor:pointer;white-space:nowrap;transition:all .2s;font-family:'Hind',sans-serif}
+.cat-chip.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+.cat-chip:hover:not(.active){border-color:var(--orange);color:var(--orange)}
+
+/* ── CARDS ── */
+.cards{display:flex;flex-direction:column;gap:10px}
+.card{background:#fff;border:1px solid var(--border);border-radius:14px;cursor:pointer;transition:all .22s;box-shadow:0 1px 4px rgba(11,61,145,.05);position:relative;overflow:hidden}
+.card:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(11,61,145,.14);border-color:#c5d0ea}
+.card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--orange);opacity:0;transition:opacity .2s}
+.card:hover::before{opacity:1}
+.card-body{display:flex;align-items:flex-start;gap:12px;padding:14px}
+.card-ico{width:48px;height:48px;border-radius:11px;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0}
+.card-info{flex:1;min-width:0}
+.card-title{font-weight:700;font-size:14px;color:var(--text);line-height:1.4;margin-bottom:3px;padding-right:56px}
+.card-dept{font-size:12px;color:var(--muted);margin-bottom:8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.card-tags{display:flex;flex-wrap:wrap;gap:5px}
+.tag{font-size:11px;padding:3px 9px;border-radius:20px;font-weight:600;white-space:nowrap}
+.t-type{background:#EEF2FF;color:#3730a3}
+.t-green{background:#dcfce7;color:#166534}
+.t-orange{background:#fff7ed;color:#c2410c}
+.t-blue{background:#dbeafe;color:#1e40af}
+.t-purple{background:#ede9fe;color:#5b21b6}
+.t-red{background:#fee2e2;color:#991b1b}
+.t-gray{background:#f1f5f9;color:#475569}
+.t-yellow{background:#fef9c3;color:#92400e}
+.ribbon{position:absolute;top:0;right:0;padding:3px 11px;font-size:9px;font-weight:800;border-radius:0 14px 0 10px;letter-spacing:.5px}
+.r-new{background:var(--red);color:#fff}
+.r-hot{background:var(--orange);color:#fff}
+.r-result{background:#2563eb;color:#fff}
+
+/* ── EMPTY ── */
+.empty{text-align:center;padding:56px 20px;color:var(--muted)}
+.empty-ico{font-size:52px;margin-bottom:12px}
+.empty-title{font-size:16px;font-weight:700;margin-bottom:6px;color:var(--navy)}
+
+/* ── SIDEBAR ── */
+.sidebar{display:flex;flex-direction:column;gap:14px}
+.side-card{background:#fff;border:1px solid var(--border);border-radius:14px;padding:14px;box-shadow:0 1px 4px rgba(11,61,145,.05)}
+.side-title{font-family:'Baloo 2',cursive;font-size:14px;font-weight:700;color:var(--navy);border-left:3px solid var(--orange);padding-left:8px;margin-bottom:10px}
+.quick-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.qbtn{padding:10px 6px;background:var(--light);border:1px solid var(--border);border-radius:10px;text-align:center;cursor:pointer;transition:all .2s;font-family:'Hind',sans-serif}
+.qbtn:hover{background:var(--orange);color:#fff;border-color:var(--orange)}
+.qbtn .qi{font-size:20px;display:block;margin-bottom:3px}
+.qbtn .ql{font-size:11px;font-weight:600}
+.imp-link{display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px dashed var(--border);font-size:12px;color:var(--text);cursor:pointer;transition:color .2s;font-weight:500}
+.imp-link:last-child{border:none}
+.imp-link:hover{color:var(--orange)}
+.imp-link .li{color:var(--orange);font-size:14px}
+.notice-box{background:linear-gradient(135deg,#fff7ed,#fff);border:1.5px solid #fed7aa;border-radius:12px;padding:12px}
+.notice-title{font-size:12px;font-weight:700;color:var(--orange);margin-bottom:6px}
+.notice-text{font-size:11px;color:var(--muted);line-height:1.6}
+
+/* ── VIEWER NOTE ── */
+.viewer-note{background:linear-gradient(135deg,#fffbeb,#fff);border:1px solid #fde68a;border-radius:10px;padding:10px 14px;font-size:12px;color:#92400e;margin-bottom:12px;display:none;cursor:pointer;font-weight:500}
+.viewer-note b{text-decoration:underline}
+
+/* ── OVERLAYS ── */
+.overlay{position:fixed;inset:0;background:rgba(11,30,70,.7);display:none;align-items:flex-end;justify-content:center;z-index:400;backdrop-filter:blur(5px)}
+.overlay.show{display:flex}
+.overlay-c{position:fixed;inset:0;background:rgba(11,30,70,.75);display:none;align-items:center;justify-content:center;z-index:500;backdrop-filter:blur(5px)}
+.overlay-c.show{display:flex}
+.modal{background:#fff;border-radius:22px 22px 0 0;width:100%;max-width:720px;max-height:90vh;overflow-y:auto;padding:24px}
+.modal-sm{background:#fff;border-radius:18px;width:92%;max-width:440px;padding:28px}
+.modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.modal-title{font-family:'Baloo 2',cursive;font-size:19px;font-weight:700;color:var(--navy)}
+.close-x{background:#f1f5f9;border:none;width:34px;height:34px;border-radius:9px;cursor:pointer;font-size:16px;color:var(--muted);transition:all .2s}
+.close-x:hover{background:#ef4444;color:#fff}
+
+/* ── FORM ── */
+.fg{margin-bottom:12px}
+.fl{font-size:12px;font-weight:600;color:var(--muted);margin-bottom:4px;display:block;letter-spacing:.2px}
+.fi,.fs,.ft{width:100%;padding:10px 14px;background:#f8faff;border:1.5px solid var(--border);border-radius:9px;font-size:13px;color:var(--text);outline:none;font-family:'Hind',sans-serif;transition:border-color .2s}
+.fi:focus,.fs:focus,.ft:focus{border-color:var(--orange);background:#fff}
+.ft{resize:vertical;min-height:80px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:500px){.frow{grid-template-columns:1fr}}
+.type-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:12px}
+.type-chip{padding:8px 4px;border:1.5px solid var(--border);border-radius:9px;text-align:center;font-size:11px;font-weight:600;cursor:pointer;transition:all .15s;background:#f8faff;font-family:'Hind',sans-serif}
+.type-chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.sbtn{width:100%;background:linear-gradient(135deg,var(--orange),var(--orange2));color:#fff;border:none;border-radius:12px;padding:14px;font-weight:700;cursor:pointer;font-size:15px;margin-top:6px;font-family:'Hind',sans-serif;transition:opacity .2s;letter-spacing:.3px}
+.sbtn:hover{opacity:.88}
+.cbtn{width:100%;background:#f1f5f9;color:var(--muted);border:none;border-radius:12px;padding:11px;font-weight:600;cursor:pointer;font-size:13px;margin-top:6px;font-family:'Hind',sans-serif}
+.cbtn:hover{background:#e2e8f0}
+
+/* ── LOGIN ── */
+.login-ico{font-size:40px;text-align:center;margin-bottom:8px}
+.login-title{font-family:'Baloo 2',cursive;font-size:22px;font-weight:700;color:var(--navy);text-align:center;margin-bottom:3px}
+.login-sub{font-size:12px;color:var(--muted);text-align:center;margin-bottom:22px}
+.pw-wrap{position:relative;margin-bottom:14px}
+.pw-inp{width:100%;padding:13px 46px 13px 16px;background:#f8faff;border:2px solid var(--border);border-radius:12px;font-size:15px;outline:none;letter-spacing:3px;font-family:'Hind',sans-serif}
+.pw-inp:focus{border-color:var(--orange)}
+.pw-eye{position:absolute;right:14px;top:50%;transform:translateY(-50%);cursor:pointer;font-size:18px;background:none;border:none;color:var(--muted)}
+.err{color:var(--red);font-size:12px;text-align:center;margin-bottom:10px;display:none;font-weight:600}
+
+/* ── DETAIL ── */
+.det-head{display:flex;gap:12px;align-items:flex-start;margin-bottom:14px}
+.det-ico{width:56px;height:56px;border-radius:12px;font-size:26px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.det-title{font-family:'Baloo 2',cursive;font-size:19px;font-weight:700;color:var(--navy);line-height:1.3;margin-bottom:3px}
+.det-dept{font-size:12px;color:var(--muted)}
+.det-desc{background:#f8faff;border:1px solid var(--border);border-radius:10px;padding:12px 14px;font-size:13px;color:#374151;line-height:1.75;margin-bottom:14px}
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:14px}
+.ic{background:var(--light);border-radius:10px;padding:10px 13px;border:1px solid var(--border)}
+.ic-lbl{font-size:10px;color:var(--muted);font-weight:600;letter-spacing:.4px;text-transform:uppercase;margin-bottom:3px}
+.ic-val{font-weight:700;font-size:13px;color:var(--navy)}
+.act-row{display:flex;gap:8px;flex-wrap:wrap}
+.abtn{flex:1;min-width:100px;padding:12px 10px;border:none;border-radius:11px;font-weight:700;cursor:pointer;font-size:13px;font-family:'Hind',sans-serif;transition:opacity .2s;letter-spacing:.2px}
+.abtn:hover{opacity:.85}
+.ab-visit{background:var(--green);color:#fff}
+.ab-share{background:#1d4ed8;color:#fff}
+.ab-edit{background:var(--orange);color:#fff}
+.ab-del{background:#ef4444;color:#fff;flex:0;padding:12px 16px}
+
+/* ── SHARE ── */
+.share-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:14px 0}
+.sopt{display:flex;flex-direction:column;align-items:center;gap:5px;padding:14px 6px;background:var(--light);border-radius:12px;cursor:pointer;transition:all .2s;border:1px solid var(--border);font-size:11px;font-weight:600;color:var(--text);font-family:'Hind',sans-serif}
+.sopt:hover{transform:translateY(-2px);box-shadow:0 4px 14px rgba(11,61,145,.12);border-color:var(--orange);color:var(--orange)}
+.sico{font-size:28px}
+.link-box{background:#f1f5f9;border-radius:10px;padding:10px 13px;font-size:12px;color:var(--muted);word-break:break-all;border:1px solid var(--border);margin-top:10px;cursor:pointer;transition:background .2s}
+.link-box:hover{background:#e2e8f0}
+
+/* ── ADMIN STATS ── */
+.astat-box{background:linear-gradient(135deg,#fff7ed,#fff);border:1.5px solid #fed7aa;border-radius:13px;padding:14px;margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.astat{text-align:center}
+.astat-n{font-family:'Baloo 2',cursive;font-size:26px;font-weight:800;color:var(--orange)}
+.astat-l{font-size:10px;color:var(--muted);font-weight:600;letter-spacing:.4px}
+
+/* ── PAGE SECTIONS ── */
+.page{display:none}.page.active{display:block}
+.page-hero{background:linear-gradient(135deg,var(--navy),#1565c0);border-radius:16px;padding:28px 24px;margin-bottom:20px;color:#fff}
+.page-hero h2{font-family:'Baloo 2',cursive;font-size:22px;font-weight:800;color:#fff;margin-bottom:8px}
+.page-hero p{font-size:13px;color:#c5d5f0;line-height:1.7}
+.about-card{background:#fff;border:1px solid var(--border);border-radius:14px;padding:20px;margin-bottom:14px;box-shadow:var(--shadow)}
+.about-card h3{font-family:'Baloo 2',cursive;color:var(--navy);font-size:17px;margin-bottom:10px;border-left:3px solid var(--orange);padding-left:10px}
+.about-card p{font-size:13px;color:#374151;line-height:1.8}
+.disc-box{background:#fff8f0;border:1.5px solid #fed7aa;border-radius:12px;padding:16px;margin-bottom:14px}
+.disc-box h3{color:var(--orange);font-size:15px;font-weight:700;margin-bottom:8px}
+.disc-box p{font-size:13px;color:#7c2d12;line-height:1.75}
+.contact-form{background:#fff;border:1px solid var(--border);border-radius:14px;padding:20px;box-shadow:var(--shadow)}
+
+/* ── TOAST ── */
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(120px);background:var(--navy);color:#fff;padding:11px 22px;border-radius:12px;font-size:13px;font-weight:600;z-index:9999;transition:transform .3s cubic-bezier(.34,1.56,.64,1);box-shadow:0 4px 20px rgba(11,61,145,.3);white-space:nowrap;pointer-events:none}
+.toast.show{transform:translateX(-50%) translateY(0)}
+
+/* ── FOOTER ── */
+.footer{background:var(--navy2);color:#93a8d8;padding:28px 16px;margin-top:32px}
+.footer-inner{max-width:1000px;margin:0 auto}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;margin-bottom:20px}
+.f-col h4{font-family:'Baloo 2',cursive;color:#fff;font-size:14px;margin-bottom:10px}
+.f-link{display:block;font-size:12px;color:#93a8d8;padding:4px 0;cursor:pointer;transition:color .2s}
+.f-link:hover{color:var(--orange)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:16px;text-align:center;font-size:12px}
+.footer-bottom a{color:var(--orange);text-decoration:none}
+
+/* ── WA FLOAT ── */
+.wa-btn{position:fixed;bottom:22px;right:18px;background:#25D366;color:#fff;width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;cursor:pointer;box-shadow:0 4px 20px rgba(37,211,102,.5);z-index:100;transition:transform .2s;text-decoration:none;border:none}
+.wa-btn:hover{transform:scale(1.08)}
+
+/* ── STATUS COLORS ── */
+.s-active{color:#16a34a}
+.s-soon{color:#d97706}
+.s-result{color:#2563eb}
+.s-admit{color:#7c3aed}
+.s-upcoming{color:#6b7280}
+</style>
+</head>
+<body>
+
+<div class="stripe"></div>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-inner">
+    <div class="logo" onclick="showPage('home')">
+      <div class="logo-icon">🔔</div>
+      <div class="logo-text">
+        <div class="name">Yojana<span>Alert</span>India</div>
+        <div class="sub">Jobs &amp; Government Scheme Updates</div>
+      </div>
+    </div>
+    <div class="header-right" id="hRight">
+      <button class="hbtn hbtn-share" onclick="shareWebsite()" title="Share">📤</button>
+      <button class="hbtn hbtn-admin" onclick="openLogin()">🔐 Admin</button>
+    </div>
+  </div>
+</header>
+
+<!-- TICKER -->
+<div class="ticker-bar">
+  <div class="ticker-label">📢 LATEST</div>
+  <div class="ticker-track">
+    <div class="ticker-scroll" id="tickerScroll">
+      <span class="ticker-item">Loading latest updates...</span>
+      <span class="ticker-item">Loading latest updates...</span>
+    </div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <button class="nav-item active" onclick="navClick('home',this)">🏠 Home</button>
+    <button class="nav-item" onclick="navClick('jobs',this)">💼 Latest Jobs</button>
+    <button class="nav-item" onclick="navClick('yojana',this)">🏛️ Govt Yojana</button>
+    <button class="nav-item" onclick="navClick('admit',this)">🎫 Admit Card</button>
+    <button class="nav-item" onclick="navClick('result',this)">📊 Results</button>
+    <button class="nav-item" onclick="navClick('state',this)">📍 State Jobs</button>
+    <button class="nav-item" onclick="navClick('contact',this)">📬 Contact Us</button>
+    <button class="nav-item" onclick="navClick('disclaimer',this)">⚖️ Disclaimer</button>
+  </div>
+</nav>
+
+<!-- ════════ PAGES ════════ -->
+
+<!-- HOME PAGE -->
+<div id="page-home" class="page active">
+  <div class="hero">
+    <div class="hero-inner">
+      <h1>🇮🇳 <span>Yojana Alert India</span></h1>
+      <p>Latest Government Schemes, Sarkari Jobs, Admit Card, Results and Official Updates in One Place.</p>
+      <div class="hero-btns">
+        <button class="hero-btn hero-btn-primary" onclick="navClick('jobs',null)">💼 Latest Jobs Dekhein</button>
+        <button class="hero-btn hero-btn-secondary" onclick="navClick('yojana',null)">🏛️ Govt Yojana</button>
+      </div>
+      <div class="hero-stats" id="heroStats">
+        <div class="hstat"><div class="hstat-val" id="hs-total">0</div><div class="hstat-lbl">Total Posts</div></div>
+        <div class="hstat"><div class="hstat-val" id="hs-jobs">0</div><div class="hstat-lbl">Active Jobs</div></div>
+        <div class="hstat"><div class="hstat-val" id="hs-yojana">0</div><div class="hstat-lbl">Yojanas</div></div>
+        <div class="hstat"><div class="hstat-val" id="hs-result">0</div><div class="hstat-lbl">Results</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="main">
+    <div>
+      <div class="viewer-note" id="viewerNote" onclick="openLogin()">
+        📢 Sirf visitor mode mein hain. Posts add/edit karne ke liye <b>Admin Login karein →</b>
+      </div>
+      <div id="adminStatBox" style="display:none"></div>
+      <div class="search-wrap">
+        <span class="search-ico">🔍</span>
+        <input class="search-inp" id="searchInp" placeholder="Job ya Yojana search karein..." oninput="renderAll()"/>
+      </div>
+      <div class="cat-row" id="catRow"></div>
+      <div class="sec-head">
+        <div class="sec-title" id="secTitle">📋 Sabhi Latest Posts</div>
+        <div class="sec-count" id="secCount">0 posts</div>
+      </div>
+      <div class="cards" id="cardsEl">
+        <div class="empty"><div class="empty-ico">⏳</div><div class="empty-title">Loading...</div></div>
+      </div>
+    </div>
+    <div class="sidebar">
+      <div class="side-card">
+        <div class="side-title">⚡ Quick Links</div>
+        <div class="quick-grid">
+          <div class="qbtn" onclick="navClick('jobs',null)"><span class="qi">💼</span><span class="ql">Naukri</span></div>
+          <div class="qbtn" onclick="navClick('yojana',null)"><span class="qi">🏛️</span><span class="ql">Yojana</span></div>
+          <div class="qbtn" onclick="navClick('admit',null)"><span class="qi">🎫</span><span class="ql">Admit Card</span></div>
+          <div class="qbtn" onclick="navClick('result',null)"><span class="qi">📊</span><span class="ql">Result</span></div>
+          <div class="qbtn" onclick="navClick('state',null)"><span class="qi">📍</span><span class="ql">State Jobs</span></div>
+          <div class="qbtn" onclick="shareWebsite()"><span class="qi">📤</span><span class="ql">Share Site</span></div>
+        </div>
+      </div>
+      <div class="side-card">
+        <div class="side-title">🔗 Official Links</div>
+        <div class="imp-link" onclick="window.open('https://ssc.nic.in','_blank')"><span class="li">🔗</span>SSC Official</div>
+        <div class="imp-link" onclick="window.open('https://upsc.gov.in','_blank')"><span class="li">🔗</span>UPSC Official</div>
+        <div class="imp-link" onclick="window.open('https://indianrailways.gov.in','_blank')"><span class="li">🔗</span>Indian Railways</div>
+        <div class="imp-link" onclick="window.open('https://ibps.in','_blank')"><span class="li">🔗</span>IBPS Banking</div>
+        <div class="imp-link" onclick="window.open('https://ncs.gov.in','_blank')"><span class="li">🔗</span>NCS Portal</div>
+        <div class="imp-link" onclick="window.open('https://pmjay.gov.in','_blank')"><span class="li">🔗</span>PM Jan Arogya</div>
+        <div class="imp-link" onclick="window.open('https://pmkisan.gov.in','_blank')"><span class="li">🔗</span>PM Kisan</div>
+      </div>
+      <div class="notice-box">
+        <div class="notice-title">⚠️ Disclaimer</div>
+        <div class="notice-text">Yojana Alert India ek independent information portal hai. Official info ke liye government websites visit karein.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- OTHER PAGES: filtered views -->
+<div id="page-jobs" class="page"><div class="main" style="grid-template-columns:1fr"><div id="fl-jobs"></div></div></div>
+<div id="page-yojana" class="page"><div class="main" style="grid-template-columns:1fr"><div id="fl-yojana"></div></div></div>
+<div id="page-admit" class="page"><div class="main" style="grid-template-columns:1fr"><div id="fl-admit"></div></div></div>
+<div id="page-result" class="page"><div class="main" style="grid-template-columns:1fr"><div id="fl-result"></div></div></div>
+<div id="page-state" class="page"><div class="main" style="grid-template-columns:1fr"><div id="fl-state"></div></div></div>
+
+<!-- CONTACT PAGE -->
+<div id="page-contact" class="page">
+  <div class="main" style="grid-template-columns:1fr">
+    <div>
+      <div class="page-hero"><h2>📬 Contact Us</h2><p>Koi sawaal ya suggestion ho to humse sampark karein.</p></div>
+      <div class="contact-form">
+        <div class="fg"><label class="fl">👤 Aapka Naam</label><input class="fi" id="cName" placeholder="Naam likhein"/></div>
+        <div class="fg"><label class="fl">📧 Email Address</label><input class="fi" id="cEmail" type="email" placeholder="email@example.com"/></div>
+        <div class="fg"><label class="fl">📝 Message</label><textarea class="ft" id="cMsg" placeholder="Apna message yahan likhein..." style="min-height:100px"></textarea></div>
+        <button class="sbtn" onclick="sendContact()">📤 Message Bhejein</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- DISCLAIMER PAGE -->
+<div id="page-disclaimer" class="page">
+  <div class="main" style="grid-template-columns:1fr">
+    <div>
+      <div class="page-hero"><h2>⚖️ Disclaimer</h2><p>Yojana Alert India ke liye important legal information.</p></div>
+      <div class="disc-box">
+        <h3>⚠️ Disclaimer</h3>
+        <p>Yojana Alert India is not a government website and is not associated with any government department or ministry.<br/><br/>This website only provides information about government schemes, job notifications, and updates for educational purposes. We try our best to provide accurate information, but users are advised to visit the official government websites for complete and verified details.</p>
+      </div>
+      <div class="about-card">
+        <h3>🏛️ About Yojana Alert India</h3>
+        <p>Yojana Alert India is an independent information portal that provides updates about Government Schemes, Sarkari Jobs, Admit Cards, Results, and other public welfare programs in India.<br/><br/>Our goal is to deliver accurate and timely information so that citizens can easily stay updated about new opportunities, recruitment notifications, and government initiatives.<br/><br/>We collect information from official government websites, employment news, and public announcements and present it in a simple and easy-to-understand format for our users.<br/><br/>Yojana Alert India is not a government website and is not affiliated with any government department. For official information, users should always visit the respective government websites.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="f-col">
+        <h4>🔔 Yojana Alert India</h4>
+        <p style="font-size:12px;color:#93a8d8;line-height:1.7">Government Schemes, Sarkari Jobs, Admit Card, Results – Sabse Pehle Yahan.</p>
+      </div>
+      <div class="f-col">
+        <h4>Quick Links</h4>
+        <span class="f-link" onclick="navClick('jobs',null)">💼 Latest Jobs</span>
+        <span class="f-link" onclick="navClick('yojana',null)">🏛️ Govt Yojana</span>
+        <span class="f-link" onclick="navClick('admit',null)">🎫 Admit Card</span>
+        <span class="f-link" onclick="navClick('result',null)">📊 Results</span>
+        <span class="f-link" onclick="navClick('state',null)">📍 State Jobs</span>
+      </div>
+      <div class="f-col">
+        <h4>Information</h4>
+        <span class="f-link" onclick="navClick('contact',null)">📬 Contact Us</span>
+        <span class="f-link" onclick="navClick('disclaimer',null)">⚖️ Disclaimer</span>
+        <span class="f-link" onclick="shareWebsite()">📤 Share Website</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 <a onclick="showPage('home')">Yojana Alert India</a> | Independent Information Portal | Not a Government Website</p>
+      <p style="margin-top:4px">Made with ❤️ for India 🇮🇳 | <a onclick="openLogin()">Admin Panel</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- WA FLOAT -->
+<button class="wa-btn" onclick="shareWebsite()" title="Share on WhatsApp">📤</button>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<!-- ══════════ MODALS ══════════ -->
+
+<!-- LOGIN -->
+<div class="overlay-c" id="loginModal">
+  <div class="modal-sm">
+    <div class="login-ico">🔐</div>
+    <div class="login-title">Admin Login</div>
+    <div class="login-sub">Sirf admin hi posts add, edit aur delete kar sakta hai</div>
+    <div class="pw-wrap">
+      <input class="pw-inp" type="password" id="pwInp" placeholder="Password dalein" onkeydown="if(event.key==='Enter')doLogin()"/>
+      <button class="pw-eye" onclick="togglePw()" id="eyeBtn">👁️</button>
+    </div>
+    <div class="err" id="errMsg">❌ Galat password! Dobara try karein.</div>
+    <button class="sbtn" onclick="doLogin()">Login Karein →</button>
+    <button class="cbtn" onclick="closeM('loginModal')">✕ Cancel</button>
+  </div>
+</div>
+
+<!-- ADD/EDIT FORM -->
+<div class="overlay" id="formModal">
+  <div class="modal">
+    <div class="modal-head">
+      <div class="modal-title" id="fmTitle">➕ Nayi Post Add Karein</div>
+      <button class="close-x" onclick="closeM('formModal')">✕</button>
+    </div>
+    <div class="fg"><label class="fl">📌 Post Type *</label><div class="type-grid" id="typeGrid"></div></div>
+    <div class="fg"><label class="fl">📋 Post Title *</label><input class="fi" id="fTitle" placeholder="jaise: SSC CGL 2025 Notification"/></div>
+    <div class="frow">
+      <div class="fg"><label class="fl">🏛️ Department / Board *</label><input class="fi" id="fDept" placeholder="jaise: Staff Selection Commission"/></div>
+      <div class="fg"><label class="fl">📝 Total Vacancies</label><input class="fi" id="fPosts" type="number" placeholder="jaise: 17000"/></div>
+    </div>
+    <div class="frow">
+      <div class="fg"><label class="fl">📅 Last Date / Date</label><input class="fi" id="fDate" type="date"/></div>
+      <div class="fg"><label class="fl">📌 Status</label>
+        <select class="fs" id="fStatus">
+          <option value="Active">✅ Active</option>
+          <option value="Closing Soon">⚠️ Closing Soon</option>
+          <option value="Result Out">🎉 Result Out</option>
+          <option value="Admit Card">🎫 Admit Card Out</option>
+          <option value="Answer Key">📝 Answer Key Out</option>
+          <option value="Upcoming">🔜 Upcoming</option>
+        </select>
+      </div>
+    </div>
+    <div class="frow">
+      <div class="fg"><label class="fl">🎓 Qualification</label><input class="fi" id="fQual" placeholder="jaise: 10th/12th/Graduation"/></div>
+      <div class="fg"><label class="fl">👤 Age Limit</label><input class="fi" id="fAge" placeholder="jaise: 18-35"/></div>
+    </div>
+    <div class="frow">
+      <div class="fg"><label class="fl">💰 Salary/Benefit (₹)</label><input class="fi" id="fSalary" placeholder="jaise: 25500-151100"/></div>
+      <div class="fg"><label class="fl">📍 State (State Jobs ke liye)</label>
+        <select class="fs" id="fState">
+          <option value="">All India</option>
+          <option>Uttar Pradesh</option><option>Bihar</option><option>Rajasthan</option>
+          <option>Madhya Pradesh</option><option>Maharashtra</option><option>Gujarat</option>
+          <option>Haryana</option><option>Punjab</option><option>Delhi</option>
+          <option>West Bengal</option><option>Tamil Nadu</option><option>Karnataka</option>
+          <option>Other State</option>
+        </select>
+      </div>
+    </div>
+    <div class="fg"><label class="fl">🔗 Official Link</label><input class="fi" id="fLink" placeholder="https://official-website.gov.in"/></div>
+    <div class="fg"><label class="fl">📄 Description</label><textarea class="ft" id="fDesc" placeholder="Post ke baare mein detail mein likhein..."></textarea></div>
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;cursor:pointer" onclick="document.getElementById('fNew').click()">
+      <input type="checkbox" id="fNew" checked style="width:16px;height:16px;accent-color:var(--orange)"/>
+      <label style="font-size:13px;cursor:pointer;font-weight:500">🆕 NEW badge lagaayein (naya post hai)</label>
+    </div>
+    <button class="sbtn" id="fSubmit" onclick="submitPost()">➕ Post Add Karein</button>
+    <button class="cbtn" onclick="closeM('formModal')">Cancel</button>
+  </div>
+</div>
+
+<!-- DETAIL MODAL -->
+<div class="overlay" id="detailModal">
+  <div class="modal">
+    <div class="modal-head">
+      <div class="modal-title">📋 Post Detail</div>
+      <button class="close-x" onclick="closeM('detailModal')">✕</button>
+    </div>
+    <div id="detailBody"></div>
+  </div>
+</div>
+
+<!-- SHARE MODAL -->
+<div class="overlay-c" id="shareModal">
+  <div class="modal-sm">
+    <div class="modal-head">
+      <div class="modal-title">📤 Share Karein</div>
+      <button class="close-x" onclick="closeM('shareModal')">✕</button>
+    </div>
+    <div id="shareBody"></div>
+  </div>
+</div>
+
+<!-- ══════════ FIREBASE + SCRIPT ══════════ -->
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getFirestore, collection, onSnapshot, doc, setDoc, deleteDoc } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+// ════════════════════════════════════════════════════
+//  🔥 STEP 1: APNA FIREBASE CONFIG YAHAN PASTE KAREIN
+//  firebase.google.com → Console → Project Settings
+// ════════════════════════════════════════════════════
+const firebaseConfig = {
+  apiKey: "APNI_API_KEY_YAHAN",
+  authDomain: "APNA_PROJECT.firebaseapp.com",
+  projectId: "APNA_PROJECT_ID",
+  storageBucket: "APNA_PROJECT.appspot.com",
+  messagingSenderId: "111111111111",
+  appId: "1:111111111111:web:abcdefabcdef"
+};
+
+try {
+  const app = initializeApp(firebaseConfig);
+  const db = getFirestore(app);
+  // Real-time listener — admin ki update SABKI screen pe turant dikhti hai
+  onSnapshot(collection(db, "yai_posts"), snap => {
+    window._posts = snap.docs.map(d => ({id:d.id,...d.data()}));
+    window._fbOn = true;
+    if(window._refresh) window._refresh();
+  });
+  window._fbSave  = async p => await setDoc(doc(db,"yai_posts",String(p.id)),p);
+  window._fbDel   = async id => await deleteDoc(doc(db,"yai_posts",String(id)));
+  window._fbOn = false;
+} catch(e){
+  console.warn("Firebase nahi mila — local mode chal raha hai.");
+  window._fbOn = false;
+}
+</script>
+
+<script>
+// ════════ CONFIG ════════
+// 🔒 STEP 2: APNA ADMIN PASSWORD YAHAN CHANGE KAREIN
+const ADMIN_PASS = "Yojana@Admin2025";
+const SITE = window.location.origin + window.location.pathname;
+const SITENAME = "Yojana Alert India";
+
+const TYPES = ["Latest Jobs","Govt Yojana","Admit Card","Result","State Jobs","Answer Key","Syllabus","Admission"];
+const T_ICO = {"Latest Jobs":"💼","Govt Yojana":"🏛️","Admit Card":"🎫","Result":"📊","State Jobs":"📍","Answer Key":"📝","Syllabus":"📚","Admission":"🎓"};
+const T_TAG = {"Latest Jobs":"t-orange","Govt Yojana":"t-blue","Admit Card":"t-purple","Result":"t-green","State Jobs":"t-yellow","Answer Key":"t-blue","Syllabus":"t-gray","Admission":"t-blue"};
+const T_BG = {"Latest Jobs":"#fff7ed","Govt Yojana":"#eff6ff","Admit Card":"#f5f3ff","Result":"#f0fdf4","State Jobs":"#fefce8","Answer Key":"#eff6ff","Syllabus":"#f8fafc","Admission":"#eff6ff"};
+const CATS = ["All","SSC","UPSC","Railway","Bank","Police","Defence","State Govt","PSU","Central Govt"];
+const STATUS_C = {"Active":"#16a34a","Closing Soon":"#d97706","Result Out":"#2563eb","Admit Card":"#7c3aed","Answer Key":"#0284c7","Upcoming":"#6b7280"};
+
+// ════════ STATE ════════
+let isAdmin=false, curPage="home", selCat="All", editId=null, selType="Latest Jobs";
+
+// Demo posts (shown before Firebase setup)
+const DEMO=[
+  {id:"d1",type:"Latest Jobs",title:"SSC CGL 2025 Recruitment Notification",department:"Staff Selection Commission",posts:17727,lastDate:"2025-07-15",qualification:"Graduation",age:"18-32",salary:"25500-151100",link:"https://ssc.nic.in",status:"Active",state:"",description:"SSC CGL 2025 ke liye 17727 vacancies. Group B aur C posts ke liye bhari. Online apply karein.",isNew:true,createdAt:Date.now()},
+  {id:"d2",type:"Govt Yojana",title:"PM Kisan Samman Nidhi Yojana 2025",department:"Ministry of Agriculture",posts:0,lastDate:"",qualification:"Kisan (Farmer)",age:"18+",salary:"6000 per year",link:"https://pmkisan.gov.in",status:"Active",state:"",description:"Pm Kisan Yojana ke antargat kisanon ko 6000 rupaye prasati varsh teen kiston mein milte hain.",isNew:true,createdAt:Date.now()-3600000},
+  {id:"d3",type:"Admit Card",title:"Railway RRB NTPC 2025 Admit Card Download",department:"Railway Recruitment Board",posts:11558,lastDate:"2025-06-30",qualification:"12th / Graduation",age:"18-33",salary:"19900-92300",link:"https://indianrailways.gov.in",status:"Admit Card",state:"",description:"RRB NTPC 2025 ka admit card download link active ho gaya. Apna hall ticket abhi download karein.",isNew:false,createdAt:Date.now()-86400000},
+  {id:"d4",type:"Result",title:"UPSC Civil Services Prelims 2025 Result Declared",department:"Union Public Service Commission",posts:1056,lastDate:"2025-05-20",qualification:"Any Degree",age:"21-32",salary:"56100-250000",link:"https://upsc.gov.in",status:"Result Out",state:"",description:"UPSC CSE 2025 Prelims result declare ho gaya. Qualified candidates Mains form bharen.",isNew:true,createdAt:Date.now()-172800000},
+  {id:"d5",type:"State Jobs",title:"UP Police Constable Bharti 2025",department:"Uttar Pradesh Police",posts:60244,lastDate:"2025-08-10",qualification:"12th Pass",age:"18-22",salary:"21700-69100",link:"https://uppbpb.gov.in",status:"Active",state:"Uttar Pradesh",description:"UP Police 60244 constable vacancies. 12th pass candidates apply kar sakte hain.",isNew:true,createdAt:Date.now()-259200000},
+];
+
+function getPosts(){ return (window._fbOn&&window._posts&&window._posts.length)?window._posts:(JSON.parse(localStorage.getItem("yai_posts")||"null")||DEMO); }
+function saveLoc(arr){ localStorage.setItem("yai_posts",JSON.stringify(arr)); }
+
+// ════════ AUTH ════════
+function doLogin(){
+  if(document.getElementById("pwInp").value===ADMIN_PASS){
+    isAdmin=true; document.getElementById("pwInp").value=""; document.getElementById("errMsg").style.display="none";
+    closeM("loginModal"); renderHeader(); renderAll(); renderAdminStat(); showToast("✅ Admin login ho gaya!");
+  } else { document.getElementById("errMsg").style.display="block"; document.getElementById("pwInp").value=""; document.getElementById("pwInp").focus(); }
+}
+function doLogout(){ isAdmin=false; renderHeader(); renderAll(); document.getElementById("adminStatBox").style.display="none"; document.getElementById("viewerNote").style.display="block"; showToast("👋 Logout ho gaye"); }
+function openLogin(){ openM("loginModal"); setTimeout(()=>document.getElementById("pwInp").focus(),100); }
+function togglePw(){ const i=document.getElementById("pwInp"); i.type=i.type==="password"?"text":"password"; document.getElementById("eyeBtn").textContent=i.type==="password"?"👁️":"🙈"; }
+
+// ════════ HEADER ════════
+function renderHeader(){
+  const el=document.getElementById("hRight");
+  if(isAdmin){
+    el.innerHTML=`<span class="admin-badge">👑 Admin</span><button class="hbtn hbtn-add" onclick="openAddForm()">➕ Add Post</button><button class="hbtn hbtn-logout" onclick="doLogout()">🚪 Logout</button>`;
+    document.getElementById("viewerNote").style.display="none";
+  } else {
+    el.innerHTML=`<button class="hbtn hbtn-share" onclick="shareWebsite()">📤</button><button class="hbtn hbtn-admin" onclick="openLogin()">🔐 Admin</button>`;
+    if(curPage==="home") document.getElementById("viewerNote").style.display="block";
+  }
+}
+
+// ════════ NAVIGATION ════════
+function showPage(page){
+  document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
+  document.getElementById("page-"+page).classList.add("active");
+  curPage=page;
+  if(page==="home"){ renderAll(); renderAdminStat(); if(!isAdmin) document.getElementById("viewerNote").style.display="block"; }
+  else if(["jobs","yojana","admit","result","state"].includes(page)){ renderFiltered(page); }
+}
+function navClick(page, el){
+  document.querySelectorAll(".nav-item").forEach(n=>n.classList.remove("active"));
+  if(el) el.classList.add("active");
+  showPage(page);
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+// ════════ FILTERED PAGES ════════
+const PAGE_TYPE={"jobs":"Latest Jobs","yojana":"Govt Yojana","admit":"Admit Card","result":"Result","state":"State Jobs"};
+const PAGE_TITLE={"jobs":"💼 Latest Jobs","yojana":"🏛️ Government Yojana","admit":"🎫 Admit Card","result":"📊 Results","state":"📍 State Jobs"};
+function renderFiltered(page){
+  const type=PAGE_TYPE[page]; const title=PAGE_TITLE[page];
+  let posts=getPosts().filter(p=>p.type===type).sort((a,b)=>(b.createdAt||0)-(a.createdAt||0));
+  const el=document.getElementById("fl-"+page);
+  el.innerHTML=`<div class="page-hero" style="border-radius:16px"><h2>${title}</h2><p>${posts.length} posts available</p></div>
+    ${isAdmin?`<div style="text-align:right;margin-bottom:12px"><button class="sbtn" style="max-width:200px" onclick="openAddForm()">➕ Post Add Karein</button></div>`:""}
+    <div class="cards">${posts.length?posts.map(p=>cardHTML(p)).join(""):`<div class="empty"><div class="empty-ico">${T_ICO[type]||"📋"}</div><div class="empty-title">Abhi koi post nahi</div>${isAdmin?`<button class="sbtn" style="max-width:200px;margin:16px auto 0" onclick="openAddForm()">➕ Pehli Post Dalein</button>`:""}</div>`}</div>`;
+}
+
+// ════════ HOME RENDER ════════
+function renderAll(){
+  const q=(document.getElementById("searchInp")||{}).value?.toLowerCase()||"";
+  let posts=getPosts();
+  if(selCat!=="All") posts=posts.filter(p=>p.category===selCat);
+  if(q) posts=posts.filter(p=>(p.title||"").toLowerCase().includes(q)||(p.department||"").toLowerCase().includes(q));
+  posts=posts.sort((a,b)=>(b.createdAt||0)-(a.createdAt||0));
+  const el=document.getElementById("cardsEl");
+  if(!el) return;
+  document.getElementById("secCount").textContent=posts.length+" posts";
+  if(!posts.length){
+    el.innerHTML=`<div class="empty"><div class="empty-ico">📭</div><div class="empty-title">Koi post nahi mili</div>${isAdmin?'<button class="sbtn" style="max-width:200px;margin:12px auto 0" onclick="openAddForm()">➕ Post Add Karein</button>':""}</div>`;
+    return;
+  }
+  el.innerHTML=posts.map(cardHTML).join("");
+  updateHeroStats();
+}
+window._refresh=()=>{ renderAll(); renderTicker(); updateHeroStats(); };
+
+function updateHeroStats(){
+  const p=getPosts();
+  const s=id=>document.getElementById(id);
+  s("hs-total").textContent=p.length;
+  s("hs-jobs").textContent=p.filter(x=>x.type==="Latest Jobs"&&x.status==="Active").length;
+  s("hs-yojana").textContent=p.filter(x=>x.type==="Govt Yojana").length;
+  s("hs-result").textContent=p.filter(x=>x.type==="Result").length;
+}
+
+// ════════ CAT BAR ════════
+function renderCats(){
+  const el=document.getElementById("catRow");
+  if(!el) return;
+  el.innerHTML=CATS.map(c=>`<button class="cat-chip${c===selCat?" active":""}" onclick="selCat='${c}';renderCats();renderAll()">${c}</button>`).join("");
+}
+
+// ════════ TICKER ════════
+function renderTicker(){
+  const posts=getPosts().slice(0,14);
+  if(!posts.length) return;
+  const items=posts.map(p=>`<span class="ticker-item" onclick="openDetail('${p.id}')">${p.title}</span>`).join("");
+  const el=document.getElementById("tickerScroll");
+  if(el) el.innerHTML=items+items;
+}
+
+// ════════ CARD HTML ════════
+function cardHTML(p){
+  const ico=T_ICO[p.type]||"📋"; const bg=T_BG[p.type]||"#f1f5f9"; const tagC=T_TAG[p.type]||"t-gray";
+  const days=p.lastDate?Math.ceil((new Date(p.lastDate)-new Date())/86400000):999;
+  const dTag=p.lastDate?(days<0?'<span class="tag t-red">⛔ Expired</span>':days===0?'<span class="tag t-red">🔴 Aaj Last Date</span>':days<7?`<span class="tag t-red">📅 ${days} din baki</span>`:`<span class="tag t-gray">📅 ${days} din baki</span>`):"";
+  const dotC=STATUS_C[p.status]||"#6b7280";
+  const ribbon=p.isNew?'<div class="ribbon r-new">🆕 NEW</div>':p.status==="Result Out"?'<div class="ribbon r-result">🎉 RESULT</div>':p.status==="Admit Card"?'<div class="ribbon r-hot">🎫 ADMIT</div>':"";
+  return `<div class="card" onclick="openDetail('${p.id}')">
+    ${ribbon}
+    <div class="card-body">
+      <div class="card-ico" style="background:${bg}">${ico}</div>
+      <div class="card-info">
+        <div class="card-title">${p.title}</div>
+        <div class="card-dept">${p.department||""}${p.state?" • "+p.state:""}</div>
+        <div class="card-tags">
+          <span class="tag ${tagC}">${ico} ${p.type}</span>
+          <span class="tag t-gray"><span style="width:6px;height:6px;border-radius:50%;background:${dotC};display:inline-block;margin-right:3px"></span>${p.status||"Active"}</span>
+          ${p.posts?`<span class="tag t-orange">📝 ${Number(p.posts).toLocaleString()} Posts</span>`:""}
+          ${dTag}
+        </div>
+      </div>
+    </div>
+  </div>`;
+}
+
+// ════════ DETAIL ════════
+function openDetail(id){
+  const p=getPosts().find(x=>x.id===id); if(!p) return;
+  const days=p.lastDate?Math.ceil((new Date(p.lastDate)-new Date())/86400000):null;
+  const dStr=days===null?"N/A":days<0?"⛔ Expired":days===0?"🔴 Aaj Last Date!":days<7?`📅 ${days} din baki (${p.lastDate})`:`📅 ${p.lastDate}`;
+  document.getElementById("detailBody").innerHTML=`
+    <div class="det-head">
+      <div class="det-ico" style="background:${T_BG[p.type]||"#f1f5f9"}">${T_ICO[p.type]||"📋"}</div>
+      <div><div class="det-title">${p.title}</div><div class="det-dept">${p.department||""}${p.state?" • "+p.state:""}</div></div>
+    </div>
+    ${p.description?`<div class="det-desc">${p.description}</div>`:""}
+    <div class="info-grid">
+      <div class="ic"><div class="ic-lbl">Type</div><div class="ic-val">${T_ICO[p.type]||""} ${p.type}</div></div>
+      <div class="ic"><div class="ic-lbl">Status</div><div class="ic-val">${p.status||"Active"}</div></div>
+      <div class="ic"><div class="ic-lbl">Total Vacancies</div><div class="ic-val">${p.posts?Number(p.posts).toLocaleString():"N/A"}</div></div>
+      <div class="ic"><div class="ic-lbl">Last Date</div><div class="ic-val">${dStr}</div></div>
+      <div class="ic"><div class="ic-lbl">Qualification</div><div class="ic-val">${p.qualification||"N/A"}</div></div>
+      <div class="ic"><div class="ic-lbl">Age Limit</div><div class="ic-val">${p.age||"N/A"}</div></div>
+      <div class="ic"><div class="ic-lbl">Salary / Benefit</div><div class="ic-val">${p.salary?"₹"+p.salary:"N/A"}</div></div>
+      <div class="ic"><div class="ic-lbl">State</div><div class="ic-val">${p.state||"All India"}</div></div>
+    </div>
+    <div class="act-row">
+      ${p.link&&p.link!="#"?`<button class="abtn ab-visit" onclick="window.open('${p.link}','_blank')">🔗 Official Site</button>`:""}
+      <button class="abtn ab-share" onclick="openShare('${p.id}')">📤 Share</button>
+      ${isAdmin?`<button class="abtn ab-edit" onclick="editPost('${p.id}')">✏️ Edit</button><button class="abtn ab-del" onclick="delPost('${p.id}')">🗑️</button>`:""}
+    </div>`;
+  openM("detailModal");
+}
+
+// ════════ SHARE ════════
+function openShare(id){
+  const p=getPosts().find(x=>x.id===id); if(!p) return;
+  const url=SITE+"?post="+encodeURIComponent(id);
+  const msg=`📋 *${p.title}*\n🏛️ ${p.department||""}\n📌 ${p.status||""}\n${p.lastDate?"📅 Last Date: "+p.lastDate+"\n":""}\n👉 ${url}\n\n🔔 *${SITENAME}* – Sarkari Jobs & Yojana Updates`;
+  const enc=encodeURIComponent(msg), eurl=encodeURIComponent(url);
+  document.getElementById("shareBody").innerHTML=`
+    <p style="font-size:13px;color:var(--muted);margin-bottom:2px">Kisi bhi platform pe share karein:</p>
+    <div class="share-grid">
+      <div class="sopt" onclick="window.open('https://wa.me/?text=${enc}','_blank')"><span class="sico">💬</span>WhatsApp</div>
+      <div class="sopt" onclick="window.open('https://t.me/share/url?url=${eurl}&text=${enc}','_blank')"><span class="sico">✈️</span>Telegram</div>
+      <div class="sopt" onclick="window.open('https://www.facebook.com/sharer/sharer.php?u=${eurl}','_blank')"><span class="sico">📘</span>Facebook</div>
+      <div class="sopt" onclick="window.open('https://twitter.com/intent/tweet?text=${enc}','_blank')"><span class="sico">🐦</span>Twitter/X</div>
+      <div class="sopt" onclick="copyLink('${url}')"><span class="sico">🔗</span>Link Copy</div>
+      <div class="sopt" onclick="nShare('${encodeURIComponent(p.title)}','${encodeURIComponent(url)}')"><span class="sico">📤</span>More</div>
+    </div>
+    <div class="link-box" onclick="copyLink('${url}')" title="Click to copy">🔗 ${url}</div>`;
+  openM("shareModal");
+}
+function shareWebsite(){
+  if(navigator.share) navigator.share({title:SITENAME,url:SITE});
+  else window.open("https://wa.me/?text="+encodeURIComponent(`🔔 *${SITENAME}*\nSarkari Jobs, Yojana, Admit Card, Result – Sabse Pehle!\n👉 ${SITE}`),"_blank");
+}
+function copyLink(url){ navigator.clipboard.writeText(url).then(()=>{ showToast("✅ Link copy ho gaya!"); closeM("shareModal"); }); }
+function nShare(t,u){ if(navigator.share) navigator.share({title:decodeURIComponent(t),url:decodeURIComponent(u)}); else copyLink(decodeURIComponent(u)); }
+
+// ════════ ADD/EDIT FORM ════════
+function renderTypeGrid(){
+  document.getElementById("typeGrid").innerHTML=TYPES.map(t=>`<div class="type-chip${t===selType?" on":""}" onclick="selType='${t}';renderTypeGrid()">${T_ICO[t]||""} ${t}</div>`).join("");
+}
+function openAddForm(){
+  if(!isAdmin){openLogin();return;}
+  editId=null; selType="Latest Jobs";
+  document.getElementById("fmTitle").textContent="➕ Nayi Post Add Karein";
+  document.getElementById("fSubmit").textContent="➕ Post Add Karein";
+  ["fTitle","fDept","fQual","fAge","fSalary","fLink","fDesc"].forEach(i=>document.getElementById(i).value="");
+  document.getElementById("fPosts").value=""; document.getElementById("fDate").value="";
+  document.getElementById("fStatus").value="Active"; document.getElementById("fNew").checked=true;
+  document.getElementById("fState").value="";
+  renderTypeGrid(); openM("formModal");
+}
+function editPost(id){
+  if(!isAdmin) return;
+  const p=getPosts().find(x=>x.id===id); if(!p) return;
+  editId=id; selType=p.type||"Latest Jobs";
+  document.getElementById("fmTitle").textContent="✏️ Post Edit Karein";
+  document.getElementById("fSubmit").textContent="✅ Update Post";
+  document.getElementById("fTitle").value=p.title||"";
+  document.getElementById("fDept").value=p.department||"";
+  document.getElementById("fPosts").value=p.posts||"";
+  document.getElementById("fDate").value=p.lastDate||"";
+  document.getElementById("fQual").value=p.qualification||"";
+  document.getElementById("fAge").value=p.age||"";
+  document.getElementById("fSalary").value=p.salary||"";
+  document.getElementById("fLink").value=p.link||"";
+  document.getElementById("fStatus").value=p.status||"Active";
+  document.getElementById("fDesc").value=p.description||"";
+  document.getElementById("fNew").checked=p.isNew||false;
+  document.getElementById("fState").value=p.state||"";
+  renderTypeGrid(); closeM("detailModal"); openM("formModal");
+}
+function submitPost(){
+  if(!isAdmin) return;
+  const title=document.getElementById("fTitle").value.trim();
+  const dept=document.getElementById("fDept").value.trim();
+  if(!title||!dept){ showToast("❌ Title aur Department zaroor bharein!"); return; }
+  const post={
+    type:selType, title, department:dept,
+    posts:parseInt(document.getElementById("fPosts").value)||0,
+    lastDate:document.getElementById("fDate").value,
+    qualification:document.getElementById("fQual").value,
+    age:document.getElementById("fAge").value,
+    salary:document.getElementById("fSalary").value,
+    link:document.getElementById("fLink").value||"#",
+    status:document.getElementById("fStatus").value,
+    description:document.getElementById("fDesc").value,
+    isNew:document.getElementById("fNew").checked,
+    state:document.getElementById("fState").value,
+    createdAt:editId?(getPosts().find(x=>x.id===editId)||{}).createdAt||Date.now():Date.now(),
+    id:editId||String(Date.now())
+  };
+  if(window._fbOn){
+    window._fbSave(post).then(()=>{ showToast(editId?"✅ Post update ho gayi!":"✅ Post add ho gayi!"); closeM("formModal"); });
+  } else {
+    let arr=getPosts(); arr=editId?arr.map(p=>p.id===editId?post:p):[post,...arr];
+    saveLoc(arr); renderAll(); renderTicker(); renderAdminStat();
+    showToast(editId?"✅ Post update ho gayi!":"✅ Post add ho gayi!"); closeM("formModal");
+  }
+}
+function delPost(id){
+  if(!isAdmin||!confirm("Kya aap yeh post delete karna chahte hain?")) return;
+  if(window._fbOn){ window._fbDel(id).then(()=>{ showToast("🗑️ Post delete ho gayi"); closeM("detailModal"); }); }
+  else { saveLoc(getPosts().filter(p=>p.id!==id)); renderAll(); renderTicker(); renderAdminStat(); showToast("🗑️ Post delete ho gayi"); closeM("detailModal"); }
+}
+
+// ════════ ADMIN STATS ════════
+function renderAdminStat(){
+  const el=document.getElementById("adminStatBox"); if(!el) return;
+  if(!isAdmin){ el.style.display="none"; return; }
+  const p=getPosts();
+  el.style.display="block";
+  el.innerHTML=`<div class="astat-box">
+    <div class="astat"><div class="astat-n">${p.length}</div><div class="astat-l">Total</div></div>
+    <div class="astat"><div class="astat-n">${p.filter(x=>x.isNew).length}</div><div class="astat-l">New</div></div>
+    <div class="astat"><div class="astat-n">${p.filter(x=>x.type==="Latest Jobs").length}</div><div class="astat-l">Jobs</div></div>
+    <div class="astat"><div class="astat-n">${p.filter(x=>x.type==="Govt Yojana").length}</div><div class="astat-l">Yojana</div></div>
+    <button class="sbtn" style="max-width:160px;padding:10px" onclick="openAddForm()">➕ Add Post</button>
+  </div>`;
+}
+
+// ════════ CONTACT ════════
+function sendContact(){
+  const n=document.getElementById("cName").value.trim();
+  const e=document.getElementById("cEmail").value.trim();
+  const m=document.getElementById("cMsg").value.trim();
+  if(!n||!m){ showToast("❌ Naam aur message zaroor bharein!"); return; }
+  const mailto=`mailto:?subject=Yojana Alert India Contact&body=Naam: ${n}%0AEmail: ${e}%0AMessage: ${m}`;
+  window.open(mailto);
+  showToast("✅ Thank you! Message ready ho gaya.");
+  document.getElementById("cName").value="";document.getElementById("cEmail").value="";document.getElementById("cMsg").value="";
+}
+
+// ════════ MODAL HELPERS ════════
+function openM(id){ document.getElementById(id).classList.add("show"); }
+function closeM(id){ document.getElementById(id).classList.remove("show"); }
+["loginModal","shareModal","formModal","detailModal"].forEach(id=>{
+  document.getElementById(id).addEventListener("click",function(e){ if(e.target===this) closeM(id); });
+});
+
+// ════════ TOAST ════════
+function showToast(msg){ const t=document.getElementById("toast"); t.textContent=msg; t.classList.add("show"); setTimeout(()=>t.classList.remove("show"),3000); }
+
+// ════════ DEEP LINK ════════
+function checkDeepLink(){
+  const id=new URLSearchParams(window.location.search).get("post");
+  if(id) setTimeout(()=>openDetail(id),700);
+}
+
+// ════════ INIT ════════
+renderHeader(); renderCats(); renderAll(); renderTicker(); updateHeroStats(); checkDeepLink();
+window.doLogin=doLogin; window.doLogout=doLogout; window.openLogin=openLogin; window.togglePw=togglePw;
+window.navClick=navClick; window.showPage=showPage; window.openAddForm=openAddForm;
+window.submitPost=submitPost; window.openDetail=openDetail; window.openShare=openShare;
+window.editPost=editPost; window.delPost=delPost; window.shareWebsite=shareWebsite;
+window.copyLink=copyLink; window.nShare=nShare; window.renderTypeGrid=renderTypeGrid;
+window.sendContact=sendContact; window.closeM=closeM;
+</script>
+</body>
+</html>
